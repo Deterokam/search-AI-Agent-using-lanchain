@@ -58,3 +58,4 @@ typing_extensions==4.16.0
 urllib3==2.8.0
 yarl==1.25.1
 streamlit==1.30.0
+pyarrow==14.0.2
